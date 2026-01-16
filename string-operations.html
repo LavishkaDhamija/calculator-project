@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Operations</title>
+    <link rel="stylesheet" href="string-style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="back-btn" onclick="window.location.href='index.html'">← Back to Calculator</button>
+            <h1>String Operations</h1>
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <label for="string1">String 1:</label>
+                <textarea id="string1" placeholder="Enter first string..." rows="3"></textarea>
+            </div>
+            <div class="input-group">
+                <label for="string2">String 2 (optional):</label>
+                <textarea id="string2" placeholder="Enter second string (for concatenation)..." rows="3"></textarea>
+            </div>
+        </div>
+
+        <div class="operations-grid">
+            <button class="operation-btn" onclick="concatenateStrings()">Concatenate</button>
+            <button class="operation-btn" onclick="removeSpaces()">Remove Spaces</button>
+            <button class="operation-btn" onclick="reverseString()">Reverse</button>
+            <button class="operation-btn" onclick="getLength()">Length</button>
+            <button class="operation-btn" onclick="toUpperCase()">Uppercase</button>
+            <button class="operation-btn" onclick="toLowerCase()">Lowercase</button>
+            <button class="operation-btn" onclick="checkPalindrome()">Check Palindrome</button>
+            <button class="operation-btn" onclick="wordCount()">Word Count</button>
+            <button class="operation-btn" onclick="removeVowels()">Remove Vowels</button>
+            <button class="operation-btn" onclick="toCamelCase()">Camel Case</button>
+            <button class="operation-btn" onclick="splitString()">Split by Space</button>
+            <button class="operation-btn" onclick="capitalizeFirst()">Capitalize First</button>
+            <button class="operation-btn" onclick="toggleCase()">Toggle Case</button>
+            <button class="operation-btn" onclick="countVowels()">Count Vowels</button>
+            <button class="operation-btn" onclick="countConsonants()">Count Consonants</button>
+            <button class="operation-btn" onclick="replaceSpaces()">Replace Spaces with -</button>
+        </div>
+
+        <div class="result-section">
+            <div class="result-header">
+                <label>Result:</label>
+                <button class="clear-btn" onclick="clearAll()">Clear All</button>
+            </div>
+            <div id="result" class="result-box">
+                <p class="placeholder">Results will appear here...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="string-script.js"></script>
+</body>
+</html>

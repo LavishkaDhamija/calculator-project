@@ -1,0 +1,261 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #000000;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.action-button-container {
+    margin-bottom: 15px;
+}
+
+.string-ops-btn {
+    width: 100%;
+    padding: 12px;
+    background: #1c1c1e;
+    color: #ffffff;
+    border: 1px solid #2c2c2e;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.string-ops-btn:hover {
+    background: #2c2c2e;
+}
+
+.calculator {
+    background: #000000;
+    border-radius: 0;
+    width: 100%;
+}
+
+.input-area {
+    background: #000000;
+    padding: 30px 20px 20px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #1c1c1e;
+}
+
+#topDisplay-container {
+    min-height: 30px;
+    margin-bottom: 10px;
+}
+
+#topDisplay {
+    color: #8e8e93;
+    font-size: 16px;
+    word-wrap: break-word;
+    text-align: right;
+    font-weight: 300;
+}
+
+#display {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 48px;
+    text-align: right;
+    outline: none;
+    font-weight: 200;
+    letter-spacing: -1px;
+}
+
+#exponential-container {
+    color: #8e8e93;
+    font-size: 14px;
+    text-align: right;
+    display: none;
+    margin-top: 5px;
+}
+
+#exponential-container.active {
+    display: block;
+}
+
+.button-container {
+    padding: 0 10px 10px;
+}
+
+.trigonometry {
+    position: relative;
+    margin-bottom: 12px;
+}
+
+#trigonometric-mode {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    background: #0a84ff;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    cursor: pointer;
+    font-weight: 600;
+    z-index: 10;
+}
+
+#trigono-toggle {
+    background: #1c1c1e;
+    padding: 12px 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #ffffff;
+    font-weight: 500;
+    display: block;
+    font-size: 14px;
+}
+
+#trigonometric-container {
+    display: none;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+}
+
+#trigonometric-container.visible {
+    display: grid;
+}
+
+.trigono-operator {
+    background: #2c2c2e;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.trigono-operator:hover {
+    background: #3a3a3c;
+}
+
+.button-area {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.button {
+    background: #3a3a3c;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 22px;
+    font-size: 22px;
+    cursor: pointer;
+    transition: all 0.15s;
+    user-select: none;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button:hover {
+    background: #48484a;
+}
+
+.button:active {
+    transform: scale(0.96);
+    background: #2c2c2e;
+}
+
+.numberButton {
+    background: #505052;
+}
+
+.numberButton:hover {
+    background: #636366;
+}
+
+.operationButton {
+    background: #2c2c2e;
+    color: #0a84ff;
+    font-weight: 500;
+}
+
+.operationButton:hover {
+    background: #3a3a3c;
+}
+
+.equal-btn {
+    background: #0a84ff !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.equal-btn:hover {
+    background: #0070e0 !important;
+}
+
+.clear-btn {
+    background: #2c2c2e;
+    color: #ff453a;
+    font-weight: 600;
+}
+
+#del {
+    background: #2c2c2e;
+    color: #ff9f0a;
+    font-weight: 600;
+}
+
+.button-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.paired-button {
+    padding: 22px 10px;
+}
+
+.toggle-visibility {
+    display: none;
+}
+
+.toggle-visibility.visible {
+    display: flex;
+}
+
+@keyframes click-animation {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(0.92); }
+}
+
+.click-animation {
+    animation: click-animation 0.15s ease;
+}
+
+@media (max-width: 480px) {
+    .button {
+        padding: 18px;
+        font-size: 20px;
+    }
+    
+    #display {
+        font-size: 40px;
+    }
+}
